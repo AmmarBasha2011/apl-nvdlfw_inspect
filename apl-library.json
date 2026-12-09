@@ -1,20 +1,20 @@
 {
-  "name": "nvdlfw_inspect",
-  "package": "nvdlfw_inspect",
-  "version": "1.0.0",
-  "title": "مكتبة nvdlfw_inspect — مكتبة nvdlfw_inspect للغة APL للغة APL",
-  "description": "مكتبة nvdlfw_inspect للغة APL. كلمات عربية للغة APL تلف حزمة nvdlfw_inspect.",
-  "entry": "nvdlfw_inspect_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nvdlfw_inspect"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nvdlfw_inspect"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nvdlfw_inspect"
+ "name": "nvdlfw_inspect",
+ "package": "nvdlfw_inspect",
+ "version": "1.0.0",
+ "title": "مكتبة nvdlfw_inspect للغة APL",
+ "description": "مكتبة nvdlfw_inspect للغة APL. كلمات عربية للغة APL تلف حزمة nvdlfw_inspect.",
+ "entry": "nvdlfw_inspect_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nvdlfw_inspect"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nvdlfw_inspect"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nvdlfw_inspect"
 }
