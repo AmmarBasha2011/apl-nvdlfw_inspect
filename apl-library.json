@@ -3,7 +3,7 @@
  "package": "nvdlfw_inspect",
  "version": "1.0.0",
  "title": "مكتبة nvdlfw_inspect للغة APL",
- "description": "مكتبة nvdlfw_inspect للغة APL. كلمات عربية للغة APL تلف حزمة nvdlfw_inspect.",
+ "description": "فحص تدريب النماذج اللغوية بأسماء عربية: الإعدادات والميزات وتصحيح التقارب.",
  "entry": "nvdlfw_inspect_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
